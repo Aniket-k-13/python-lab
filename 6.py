@@ -1,0 +1,12 @@
+num1=int(input("enter the first number:"))
+num2=int(input("enter the second number:"))
+bitwise_and= num1&num2
+bitwise_or = num1|num2
+bitwise_xor = num1^num2
+right_shift_num1 = num1>>1
+left_shift_num1 = num1<<1
+print(f"bitwise and of {num1} and {num2}={bitwise_and} ")
+print(f"Bitwise OR of {num1} | {num2} = {bitwise_or}")
+print(f"Bitwise XOR of {num1} ^ {num2} = {bitwise_xor}")
+print(f"Right shift {num1} >> 1 = {right_shift_num1}")
+print(f"Left shift {num1} << 1 = {left_shift_num1}")
